@@ -331,6 +331,7 @@ _Design, diagram, and present: design tools, whiteboards, slide makers, and site
 - [Grapes Studio](https://chatgpt.com/plugins/plugin_asdk_app_69dd38930d64819196c02d0f9db061b5) - Generate and edit websites and emails, from new pages to restyled layouts and sections.
 - [IcePanel](https://chatgpt.com/plugins/plugin_asdk_app_69d9214e90608191bb223a7610dab4ab) - Explore and create software architecture models and data flows in IcePanel from chat.
 - [Impeccable](https://chatgpt.com/plugins/plugins_6a5028ae047081918e3dfde753112690) - Create and critique frontend interfaces with 23 design commands and anti-pattern checks. 🧩
+- [Kite](https://github.com/kitedotnew/kite-agent-plugins) - Create and edit frames, text, components, and auto layout in a design file your team edits live. 🧩 · [source](https://github.com/kitedotnew/kite-agent-plugins)
 - [Klaxoon](https://chatgpt.com/plugins/plugin_asdk_app_6a0ef77980ec8191bddba4b5c76c5436) - Read, summarize, organize and update Klaxoon whiteboards to prepare workshops.
 
 <details>
