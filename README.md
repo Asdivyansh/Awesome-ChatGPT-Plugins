@@ -129,7 +129,7 @@ flowchart LR
 | [🔎 Web Search, Scraping & Browsing](#-web-search-scraping--browsing) (10) | [🤖 Automation, Agents & Integrations](#-automation-agents--integrations) (9) | [🎨 Design, Whiteboards & UI](#-design-whiteboards--ui) (36) |
 | [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (34) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (17) |
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
-| [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (27) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
+| [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
 | [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
 | [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (13) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (18) |
 | [🎓 Learning & Education](#-learning--education) (26) | [🔬 Research & Science](#-research--science) (28) | [🩺 Health, Fitness & Wellness](#-health-fitness--wellness) (19) |
@@ -550,7 +550,7 @@ _CRMs, prospecting data, sales engagement, and revenue intelligence._
 - [Gong](https://chatgpt.com/plugins/plugin_asdk_app_6a589d56de588191a5023a243c7bcfd4) - Query Gong revenue data to surface deal risks, objections, next steps, and stakeholder context.
 
 <details>
-<summary><b>Show 12 more</b></summary>
+<summary><b>Show 13 more</b></summary>
 
 - [HighLevel](https://chatgpt.com/plugins/plugin_asdk_app_69402343886881919c40ceb13a6ea1c2) - Query and work with your HighLevel CRM business data in chat.
 - [Highspot](https://chatgpt.com/plugins/plugin_asdk_app_69f0ffe2c6008191aaf507e1d354b284) - Find sales content, answer deal questions, and build pitches, Digital Rooms, and roleplays.
@@ -558,6 +558,7 @@ _CRMs, prospecting data, sales engagement, and revenue intelligence._
 - [Jobber](https://chatgpt.com/plugins/plugin_asdk_app_6a7a4428a3b08191a880934cf874b88f) - Check clients, jobs, schedules, and unpaid invoices, and turn customer emails into quotes.
 - [lemlist](https://chatgpt.com/plugins/plugin_asdk_app_6a33955cc65c819187f06301e9ea1a3e) - Build and preview multichannel outreach sequences across email, LinkedIn, calls, and SMS.
 - [Lusha](https://chatgpt.com/plugins/plugin_asdk_app_69e5f69b54d8819185e1638e73c15e3b) - Find verified B2B contacts and decision-makers, enrich records, and research outreach. 🧩
+- [MimikFlow](https://chatgpt.com/plugins/plugin_asdk_app_6a65bf81c31c81918cf1f3d1d5137041) - Find hot B2B leads, follow up on LinkedIn, email and WhatsApp, approve replies, see booked meetings.
 - [Needle](https://chatgpt.com/plugins/plugin_asdk_app_699652da05808191891ee313009645ca) - Search Reddit, Hacker News, GitHub, and X for threads ranked by buying intent and sentiment.
 - [Outreach](https://chatgpt.com/plugins/plugin_asdk_app_6a0783e216e48191957d34a5381e3b06) - Bring Outreach sales engagement data and actions into chat to complete revenue tasks.
 - [Streak](https://chatgpt.com/plugins/plugin_asdk_app_697a6fa71cf0819180be837fb974e099) - Track deals, contacts, and pipelines from Streak, the CRM built inside Gmail.
