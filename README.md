@@ -644,6 +644,7 @@ _Shop, sell, and ship: storefronts, marketplaces, product search, and logistics.
 
 - [ShopBack](https://chatgpt.com/plugins/plugin_asdk_app_6984364a642c8191875c8f5523d9e54a) - Look up available cashback offers by brand or category before you shop.
 - [Triple Whale](https://chatgpt.com/plugins/plugin_asdk_app_6a7c7cfea0348191bacb17dbe8f98c5e) - Analyze store KPIs, attribution, and metric changes, and run read-only warehouse queries.
+- [VazaPromo](https://chatgpt.com/plugins/plugin_asdk_app_6afcbefec53c819185de0cc1f883ed27) - Find tech and gaming deals in Brazil and compare prices and coupon terms across stores.
 
 </details>
 
