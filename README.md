@@ -612,6 +612,7 @@ _SEO, ads, email marketing, social scheduling, and AI-search visibility._
 - [SE Ranking](https://chatgpt.com/plugins/plugin_asdk_app_6a0b262d5c0c8191953dd94ba05412e2) - Research keywords and backlinks, run site audits, and track rankings and AI search visibility.
 - [Serpstat](https://chatgpt.com/plugins/plugin_asdk_app_698b10719a688191b53a37692efb6d81) - Cluster keywords, audit sites, and analyze competitors' rankings, backlinks, and top pages.
 - [Similarweb](https://chatgpt.com/plugins/plugin_asdk_app_695cdd7e863c819192b88beffc2033b6) - Research any website or app's traffic sources, top keywords, and audience demographics.
+- [Sitewalk: SEO Audit & Crawler](https://chatgpt.com/plugins/plugin_asdk_app_6ac47963cb448191a5b1757e0682bd6a) - Audit a site's technical SEO, get fixes ranked by impact, and monitor for new problems.
 - [Supermetrics Marketing Agent](https://chatgpt.com/plugins/plugin_asdk_app_69a1247fceb88191a0fde719fd50920d) - Analyze data from 200+ marketing sources and create or edit campaigns across ad platforms.
 - [Tailwind](https://chatgpt.com/plugins/plugin_asdk_app_6a6a4c69950c8191b9ae80cbe1ab5e00) - Generate Pinterest Pin drafts from webpages, manage boards, and schedule at recommended times. 🧩
 - [Ubersuggest](https://chatgpt.com/plugins/plugin_asdk_app_69457f8444848191918f7c00fea68076) - Research keywords, traffic, backlinks, and SERPs, and run site audits and AI visibility checks. 🧩
