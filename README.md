@@ -663,6 +663,7 @@ _Payments, invoicing, accounting, spend, payroll, and tax._
 - [Xero](https://chatgpt.com/plugins/plugin_asdk_app_6a7ee05cee1881918dbfaba26fb555e1) ⭐ - Check P&L, cash position, outstanding invoices, and top customers with read-only access.
 - [Airwallex](https://chatgpt.com/plugins/plugin_asdk_app_6aaa82fdb2e88191a5125f887f2c29c7) - Check multi-currency cash, create invoices from POs, onboard suppliers, and build integrations. 🧩
 - [Akaunting](https://chatgpt.com/plugins/plugin_asdk_app_6990fc7f07cc8191989cb4df81967487) - Create and send invoices, record income and expenses, and track payment status.
+- [AllRatesToday](https://github.com/AllRates-Today/mcp-server) - Look up official central bank rates, tax authority rates, and live exchange rates.
 - [BeanHub](https://chatgpt.com/plugins/plugin_asdk_app_6ab05e3ed54881919f5fffaceda8caec) - Search and update a Git-hosted Beancount ledger, with each change validated and committed.
 - [Brex](https://chatgpt.com/plugins/plugin_asdk_app_6961bc9309ec819199ce7ce38b7d3bf1) - Look up company expenses, cards, limits, bills, and vendors, and attach receipts or memos.
 - [Chargebee (US Region)](https://chatgpt.com/plugins/plugin_asdk_app_6a6a2ba382208191b163e604659adaa2) - Query live subscription, invoice, and payment data for renewal risk, failures, and LTV.
