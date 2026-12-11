@@ -592,6 +592,7 @@ _SEO, ads, email marketing, social scheduling, and AI-search visibility._
 - [JuzPost](https://chatgpt.com/plugins/plugin_asdk_app_6ac35f5e673c8191837b3d97fe84c761) - Draft, schedule and publish posts to 11 social networks from a chat. 🧩 · [source](https://github.com/juzpost/juzpost-agent)
 - [Keyword Tool: Free SEO Ideas](https://chatgpt.com/plugins/plugin_asdk_app_6a3b8ade83ec8191956643d17852b477) - Generate up to 1,000 Google and Bing keyword ideas with volume and trends, no sign-up.
 - [Klaviyo](https://chatgpt.com/plugins/plugin_asdk_app_694421e60cc88191a1e5bb4aa79950e4) - Analyze Klaviyo campaign and flow performance, including click rates and attributed revenue.
+- [LinkedIn & X Social Scheduler](https://chatgpt.com/plugins/plugin_asdk_app_6ad9732099fc8191bdcc2e78f639a707) - Schedule to 15 networks for $0 vs Buffer's $30/month (5 channels); X posts 5¢, 75¢ with a link.
 
 <details>
 <summary><b>Show 19 more</b></summary>
