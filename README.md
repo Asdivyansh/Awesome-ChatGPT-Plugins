@@ -603,7 +603,7 @@ _SEO, ads, email marketing, social scheduling, and AI-search visibility._
 - [MailerLite](https://chatgpt.com/plugins/plugin_asdk_app_6a6b2a7035c08191914a7c6ead20af80) - Manage subscribers, groups, campaigns, forms, segments, and automations in MailerLite.
 - [Meltwater](https://chatgpt.com/plugins/plugin_asdk_app_6a39cd00e5b48191b07ae39cca3b4dd9) - Search news and social posts, pull trends and sentiment, and build Boolean queries.
 - [Metricool](https://chatgpt.com/plugins/plugin_asdk_app_69d73fc8aa5c8191bec1583760b130c7) - Get social analytics, find recommended posting times, and create or update scheduled posts.
-- [Opus Growth](https://chatgpt.com/plugins/plugin_asdk_app_6ac905faf95c81919457910ac9ebd99a) - Run Google, Meta, Microsoft, TikTok, and LinkedIn ads from chat, previewing every change first.
+- [Opus Growth](https://chatgpt.com/plugins/plugin_asdk_app_6ac905faf95c81919457910ac9ebd99a) - Compare ad spend across nine networks, review search terms and adjust campaign budgets. 🧩
 - [Peec AI](https://chatgpt.com/plugins/plugin_asdk_app_6a79a24c9b0c819197d220e7b655c8b5) - Track brand visibility, sentiment, and share of voice across AI search engines.
 - [Postiz](https://chatgpt.com/plugins/plugin_asdk_app_6aaaf1a529808191a2a15fde824bb013) - Draft and schedule social posts across connected channels and review upcoming publishing.
 - [Puley](https://chatgpt.com/plugins/plugin_asdk_app_6ac904db9ef88191bced7cccd5bfc4da) - See competitors' live Meta and Google ads, pull local business leads, and track price changes.
