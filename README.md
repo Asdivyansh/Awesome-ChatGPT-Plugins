@@ -1324,6 +1324,7 @@ We read every listing while curating this repo. Here's what stood out:
 - [ngrok](https://ngrok.com/docs) · [Cloudflare Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/) - Expose a local `/mcp` endpoint while you develop.
 - [Buddy Tunnels](https://buddy.works/docs/tunnels-agents/tunnels) - Expose a local `/mcp` endpoint under a public hostname with `bdy tunnel http`, optionally behind Basic Auth.
 - [mcp-proxy](https://github.com/punkpeye/mcp-proxy) - Wrap a stdio MCP server as streamable HTTP so ChatGPT can reach it. ⭐ 292
+- [PluginLint](https://kalimathastrology-arch.github.io/pluginlint/) - Browser-only checks for listings, tool-output privacy, and submission test cases. · [source](https://github.com/kalimathastrology-arch/pluginlint)
 
 ### ☁️ Hosting
 
