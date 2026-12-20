@@ -717,7 +717,7 @@ _Market data, brokerages, institutional research, crypto, and personal finance._
 - [Daloopa](https://chatgpt.com/plugins/plugin_connector_692f6343042c8191b6617e8352444692) - Pull source-linked fundamental KPIs from filings and transcripts to build models and comps. 🧩
 
 <details>
-<summary><b>Show 32 more</b></summary>
+<summary><b>Show 33 more</b></summary>
 
 - [Etherscan](https://chatgpt.com/plugins/plugin_asdk_app_6a9a645c20f4819187369704eae1f1ec) - Look up wallet balances, transactions, token transfers, and verified contracts on EVM chains. 🧩
 - [Ethos](https://chatgpt.com/plugins/plugin_asdk_app_69d640fa388c8191bf830795f12a0fa9) - Get a personalized term life insurance price estimate by answering five quick questions.
@@ -747,6 +747,7 @@ _Market data, brokerages, institutional research, crypto, and personal finance._
 - [TipRanks](https://chatgpt.com/plugins/plugin_asdk_app_6a216a0ba8488191998cb0adb5fc79e5) - Get analyst consensus, price targets, Smart Scores, and insider and hedge-fund activity.
 - [Token Terminal](https://chatgpt.com/plugins/plugin_asdk_app_698cc05c31308191b8d5e3ff1676c76a) - Query standardized onchain financial and usage metrics across 100+ blockchains.
 - [Tracxn MCP](https://chatgpt.com/plugins/plugin_asdk_app_6a32406652f081919b860d8b9a545727) - Search companies, funding rounds, investors, M&A, and cap tables from Tracxn market data.
+- [Unhidea Research MCP](https://unhidea.com/en/mcp) - Institutional research commentary, cross-bank briefings, and live market desks via remote MCP.
 - [Unusual Whales](https://chatgpt.com/plugins/plugin_asdk_app_6978ec2d58fc8191b41100b978036969) - Research options flow, option chains, and insider and congressional trading data.
 - [Wealthfront](https://chatgpt.com/plugins/plugin_asdk_app_6a7516bbda188191b7e254934348f88f) - Check balances and holdings in your Wealthfront cash and investing accounts.
 - [Wefunder](https://chatgpt.com/plugins/plugin_asdk_app_6ab5e79c51a481918fbb356af1919641) - Browse startup offerings, read pitches and disclosures, and inspect round terms on Wefunder. 🧩
