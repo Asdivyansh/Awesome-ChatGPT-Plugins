@@ -127,7 +127,7 @@ flowchart LR
 | --- | --- | --- |
 | [💠 Built by OpenAI](#-built-by-openai) (48) | [💻 Coding & Software Engineering](#-coding--software-engineering) (29) | [☁️ Cloud, Deploy & Databases](#%EF%B8%8F-cloud-deploy--databases) (28) |
 | [🔎 Web Search, Scraping & Browsing](#-web-search-scraping--browsing) (10) | [🤖 Automation, Agents & Integrations](#-automation-agents--integrations) (11) | [🎨 Design, Whiteboards & UI](#-design-whiteboards--ui) (36) |
-| [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (36) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (17) |
+| [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (37) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (17) |
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
 | [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
@@ -409,6 +409,7 @@ _Generate and edit images, video, voice, music, and 3D._
 - [Tripo 3D](https://chatgpt.com/plugins/plugins_6a9055d25738819198aeedb74e8360f7) - Generate 3D models from text or images, with texturing, segmentation, rigging, and animation. 🧩
 - [VEED Video Generator](https://chatgpt.com/plugins/plugin_asdk_app_69445b148f08819187525b8c34b00175) - Pick a lifelike character and voice, then generate a share-ready video from your idea.
 - [Wistia](https://chatgpt.com/plugins/plugin_asdk_app_69bbf84283c88191a617487b95f3a895) - Upload and bulk-update Wistia videos, manage access, and check video and webinar performance. 🧩
+- [Zebracat](https://chatgpt.com/plugins/plugin_asdk_app_6b0861a8721c8191b8894f489ac1f6a7) - Create, automate, and publish short-form videos and UGC ads from prompts, scripts, links, or audio. 🧩
 
 </details>
 
