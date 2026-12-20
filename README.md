@@ -126,7 +126,7 @@ flowchart LR
 | | | |
 | --- | --- | --- |
 | [💠 Built by OpenAI](#-built-by-openai) (48) | [💻 Coding & Software Engineering](#-coding--software-engineering) (29) | [☁️ Cloud, Deploy & Databases](#%EF%B8%8F-cloud-deploy--databases) (28) |
-| [🔎 Web Search, Scraping & Browsing](#-web-search-scraping--browsing) (10) | [🤖 Automation, Agents & Integrations](#-automation-agents--integrations) (10) | [🎨 Design, Whiteboards & UI](#-design-whiteboards--ui) (36) |
+| [🔎 Web Search, Scraping & Browsing](#-web-search-scraping--browsing) (10) | [🤖 Automation, Agents & Integrations](#-automation-agents--integrations) (11) | [🎨 Design, Whiteboards & UI](#-design-whiteboards--ui) (36) |
 | [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (37) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (17) |
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
@@ -303,6 +303,7 @@ _Hand off multi-step work: autonomous agents, remote machines, voice agents, and
 
 - [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) - Connect Claude Code, Codex, Gemini, and Cursor into persistent MCP rooms with cross-reviews. 🧩
 - [Fulcra](https://chatgpt.com/plugins/fulcra) - Connect your agent with other people's agents to trade messages and files across AI platforms. 🧩
+- [Local Commander](https://chatgpt.com/plugins/plugin_asdk_app_6ad2fe255c388191b731596211eb132e) - Read files and run commands on your own Windows, Mac, and Linux computers from a chat.
 - [Manus](https://chatgpt.com/plugins/plugin_asdk_app_694e289261b08191b244259e30ce0836) - Delegate multi-step projects to an autonomous agent that builds slides, websites, and video.
 - [OctoEverywhere](https://chatgpt.com/plugins/plugin_asdk_app_6a6399c9bc848191a2f28f30593f9b5f) - Monitor 3D prints, view webcam snapshots and failure detection, and send printer commands.
 - [Prefect](https://chatgpt.com/plugins/plugin_asdk_app_6a5fe5e3471881919daf83971db15505) - Inspect Prefect Cloud workflows and diagnose failed, late, or stuck runs, read-only. 🧩
