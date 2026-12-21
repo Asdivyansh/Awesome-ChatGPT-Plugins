@@ -564,6 +564,7 @@ _CRMs, prospecting data, sales engagement, and revenue intelligence._
 - [Jobber](https://chatgpt.com/plugins/plugin_asdk_app_6a7a4428a3b08191a880934cf874b88f) - Check clients, jobs, schedules, and unpaid invoices, and turn customer emails into quotes.
 - [lemlist](https://chatgpt.com/plugins/plugin_asdk_app_6a33955cc65c819187f06301e9ea1a3e) - Build and preview multichannel outreach sequences across email, LinkedIn, calls, and SMS.
 - [Lusha](https://chatgpt.com/plugins/plugin_asdk_app_69e5f69b54d8819185e1638e73c15e3b) - Find verified B2B contacts and decision-makers, enrich records, and research outreach. 🧩
+- [Leadsets](https://github.com/leadsets/leadsets-mcp) - Search and enrich B2B people and companies, and verify work emails through a remote MCP server. 🧩 · [source](https://github.com/leadsets/leadsets-skills)
 - [MimikFlow](https://chatgpt.com/plugins/plugin_asdk_app_6a65bf81c31c81918cf1f3d1d5137041) - Find hot B2B leads, follow up on LinkedIn, email and WhatsApp, approve replies, see booked meetings.
 - [Needle](https://chatgpt.com/plugins/plugin_asdk_app_699652da05808191891ee313009645ca) - Search Reddit, Hacker News, GitHub, and X for threads ranked by buying intent and sentiment.
 - [Outreach](https://chatgpt.com/plugins/plugin_asdk_app_6a0783e216e48191957d34a5381e3b06) - Bring Outreach sales engagement data and actions into chat to complete revenue tasks.
