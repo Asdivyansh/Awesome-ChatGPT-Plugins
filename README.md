@@ -127,7 +127,7 @@ flowchart LR
 | --- | --- | --- |
 | [💠 Built by OpenAI](#-built-by-openai) (48) | [💻 Coding & Software Engineering](#-coding--software-engineering) (29) | [☁️ Cloud, Deploy & Databases](#%EF%B8%8F-cloud-deploy--databases) (28) |
 | [🔎 Web Search, Scraping & Browsing](#-web-search-scraping--browsing) (10) | [🤖 Automation, Agents & Integrations](#-automation-agents--integrations) (11) | [🎨 Design, Whiteboards & UI](#-design-whiteboards--ui) (36) |
-| [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (37) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (17) |
+| [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (37) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (18) |
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
 | [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
@@ -450,6 +450,7 @@ _Your files, notes, and second brain, searchable from chat._
 - [Heptabase](https://chatgpt.com/plugins/plugin_asdk_app_6a8df1b568f08191af42b4e26e012044) - Search and edit Heptabase cards, journals, PDFs, and databases, and place items on whiteboards.
 - [iLovePDF](https://chatgpt.com/plugins/plugin_asdk_app_6a845baf5fb88191a0ddd23a38550254) - Compress, merge, split, convert, and watermark PDFs, and OCR scanned documents. 🧩
 - [LlamaParse](https://chatgpt.com/plugins/plugin_asdk_app_6a8c892f334c8191a56023560ed46b4b) - Parse documents in any format, extract data by schema, and classify, split, or index them.
+- [Memory Hub · AI Second Brain](https://chatgpt.com/plugins/plugin_asdk_app_6ada598cec7c81918b22105edfafcb33) - Save project decisions and recall them across AI tools or share them in a team room. 🧩
 - [Readwise](https://chatgpt.com/plugins/plugin_asdk_app_69a0d0b83b5881919dd5f0e53b525d31) - Semantically search Readwise highlights and your Reader library, and triage and organize saves.
 - [Roam Research](https://chatgpt.com/plugins/plugin_asdk_app_6a32c0c428388191912577d648a44ba4) - Search, query, and edit pages and blocks in your Roam graphs, including datalog queries.
 
