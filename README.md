@@ -586,6 +586,7 @@ _SEO, ads, email marketing, social scheduling, and AI-search visibility._
 - [ラッコキーワード](https://chatgpt.com/plugins/plugin_asdk_app_6a7ed9d2070c8191b822a7a4e624e28b) - Japanese keyword research: suggestions from Google, YouTube, Amazon, Rakuten, plus volume.
 - [ActiveCampaign](https://chatgpt.com/plugins/plugin_asdk_app_6a4fb1116fe4819198f372bd1dc45baf) - Review campaign results, update contacts, build segments, and set up marketing automations. 🧩
 - [Adspirer](https://chatgpt.com/plugins/plugin_asdk_app_69461dc91ee48191ae4a14eb9bde1c21) - Manage Google, Meta, LinkedIn, and TikTok ads: review results, draft campaigns, audit tracking.
+- [Ballad](https://chatgpt.com/plugins/plugin_asdk_app_6b11eb55887c8191a4fb018226c3cc45) - Draft posts in your voice and see which ones bring people to your site. 🧩
 - [Brevo](https://chatgpt.com/plugins/plugin_asdk_app_6a8d9699480c8191b355912591c99178) - Analyze email campaign and A/B results, explore segments and draft campaigns into Brevo.
 - [BrightEdge](https://chatgpt.com/plugins/plugin_asdk_app_6a10828962c4819182e4fb78fc7ae44b) - Pull AEO citations, SEO rankings, share of voice, and competitor benchmarks from BrightEdge.
 - [CallRail](https://chatgpt.com/plugins/plugin_asdk_app_6a79f1d2046c8191abe959a682371e57) - Analyze call and interaction data to see which marketing drives leads in CallRail.
