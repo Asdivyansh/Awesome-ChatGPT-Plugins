@@ -615,6 +615,7 @@ _SEO, ads, email marketing, social scheduling, and AI-search visibility._
 - [Puley](https://chatgpt.com/plugins/plugin_asdk_app_6ac904db9ef88191bced7cccd5bfc4da) - See competitors' live Meta and Google ads, pull local business leads, and track price changes.
 - [Repostit](https://chatgpt.com/plugins/plugin_asdk_app_6aa2dbd3da6481918f64012ddfdaf405) - Turn video attachments into editable briefs, schedule posts, and check delivery.
 - [Semrush](https://chatgpt.com/plugins/plugin_connector_691fa57b709c8191b61c48b1f78dce21) - Pull Semrush SEO data on domains, keywords, backlinks, and traffic by channel and geography.
+- [Seonix](https://chatgpt.com/plugins/plugin_asdk_app_6ae8fbf25a908191af499b357af4df8f) - Audit your site, read Search Console data, plan topics, and write and publish SEO articles. · [source](https://github.com/seonix-ai/mcp)
 - [SE Ranking](https://chatgpt.com/plugins/plugin_asdk_app_6a0b262d5c0c8191953dd94ba05412e2) - Research keywords and backlinks, run site audits, and track rankings and AI search visibility.
 - [Serpstat](https://chatgpt.com/plugins/plugin_asdk_app_698b10719a688191b53a37692efb6d81) - Cluster keywords, audit sites, and analyze competitors' rankings, backlinks, and top pages.
 - [Similarweb](https://chatgpt.com/plugins/plugin_asdk_app_695cdd7e863c819192b88beffc2033b6) - Research any website or app's traffic sources, top keywords, and audience demographics.
