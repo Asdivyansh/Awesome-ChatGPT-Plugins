@@ -529,6 +529,7 @@ _Email, team chat, phone, and messaging inboxes._
 - [RingCentral Phone](https://chatgpt.com/plugins/plugin_asdk_app_6a5163accce48191ab3fac53d63cb197) - Catch up on missed calls, voicemail, SMS and call recordings from your RingCentral line. 🧩
 - [Scribble](https://chatgpt.com/plugins/plugin_asdk_app_6a7e6d2b2834819187023eba680e405f) - Draft a card in chat and have it machine-written in real ink and mailed anywhere in the US.
 - [Speko](https://chatgpt.com/plugins/plugin_asdk_app_6a88aa7070e88191b5825453492c5cf5) - Have a voice agent place real phone calls for you, then get the transcript and recording. 🧩
+- [Switchboard](https://github.com/useswitchboard/switchboard) - Put your agent in Telegram and WhatsApp chats.
 - [Textmagic](https://chatgpt.com/plugins/plugin_asdk_app_6a6890cadc048191ba10ea8321a90e3d) - Send and schedule business SMS with a cost preview, track delivery and manage contacts.
 - [TimelinesAI](https://chatgpt.com/plugins/plugin_asdk_app_6a26d97bd46081918642a70d07cf07d4) - Read, send, label and assign chats in a shared multi-number WhatsApp team inbox.
 - [Twilio Developer Kit](https://chatgpt.com/plugins/Plugin_c266c85897248191be15eb07c415f89e) - Pick the right Twilio APIs across Messaging, Voice, Verify, and SendGrid, with pitfalls noted. 🧩
