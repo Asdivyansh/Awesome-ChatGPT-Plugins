@@ -132,7 +132,7 @@ flowchart LR
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
 | [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
 | [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (13) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (18) |
-| [🎓 Learning & Education](#-learning--education) (26) | [🔬 Research & Science](#-research--science) (28) | [🩺 Health, Fitness & Wellness](#-health-fitness--wellness) (19) |
+| [🎓 Learning & Education](#-learning--education) (26) | [🔬 Research & Science](#-research--science) (28) | [🩺 Health, Fitness & Wellness](#-health-fitness--wellness) (20) |
 | [✈️ Travel & Maps](#%EF%B8%8F-travel--maps) (65) | [🏠 Real Estate, Food & Local Services](#-real-estate-food--local-services) (27) | [🎵 Music, Media & Entertainment](#-music-media--entertainment) (22) |
 | [🎮 Games, Fun & Lifestyle](#-games-fun--lifestyle) (22) |  |  |
 
@@ -1002,6 +1002,7 @@ _Fitness, nutrition, wellness, and healthcare data tools. Not medical advice._
 - [COROS](https://chatgpt.com/plugins/plugin_asdk_app_6a0694cbb2608191bbefb74ba810ab68) - Explore COROS activity, sleep, HRV, and recovery data and create training plans and workouts.
 - [Fitbod](https://chatgpt.com/plugins/plugin_asdk_app_695c64b1d0f08191a1b440a5329b8b95) - Get a complete workout with exercises, sets, reps, and weights from a plain-language request.
 - [Function Health](https://chatgpt.com/plugins/plugin_asdk_app_6949b36d7c008191b61e56d4ada8cff2) - View your lab test results, ask health questions, and get nutrition plans.
+- [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) - Run 37 clinical calculators and search 8-language health guides via zero-auth MCP. 🧩 · [source](https://github.com/healthvietnam/healthvietnam.com)
 - [Hevy](https://chatgpt.com/plugins/plugin_asdk_app_6a47ca602a648191b777ecea734e4b9d) - Build workout plans saved to your Hevy account and get tips from your past workout data.
 - [HoldsUp](https://chatgpt.com/plugins/plugin_asdk_app_6ab6a0a4ce3c819190fbf61fff8b496b) - Check health and science podcast claims against published research with GRADE ratings.
 - [Insight Timer](https://chatgpt.com/plugins/plugin_asdk_app_6985455f9ad48191954c37eddafc782d) - Find guided meditations, sleep tracks, breathwork, and talks from a large free library.
