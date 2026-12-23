@@ -727,6 +727,7 @@ _Market data, brokerages, institutional research, crypto, and personal finance._
 - [Etherscan](https://chatgpt.com/plugins/plugin_asdk_app_6a9a645c20f4819187369704eae1f1ec) - Look up wallet balances, transactions, token transfers, and verified contracts on EVM chains. 🧩
 - [Ethos](https://chatgpt.com/plugins/plugin_asdk_app_69d640fa388c8191bf830795f12a0fa9) - Get a personalized term life insurance price estimate by answering five quick questions.
 - [FactSet AI-Ready Data](https://chatgpt.com/plugins/plugin_asdk_app_699727751b1c819193883394649579e2) - Connect FactSet financial data and analytics to investment research workflows in ChatGPT.
+- [Fair Value Calculator](https://chatgpt.com/plugins/plugin_asdk_app_6ac34984a41c8191a3010428a827e1ab) - Look up fair value estimates and quality scores, compare stocks, and screen for candidates. 🧩
 - [Fitch Solutions](https://chatgpt.com/plugins/plugin_asdk_app_6a63adc4b1cc81919da70e038220f5eb) - Query Fitch Ratings research, CreditSights intelligence, and BMI country and sector risk.
 - [FMP](https://chatgpt.com/plugins/plugin_asdk_app_69aa0adb8df081918832f2a84cb57adf) - Pull stock fundamentals, financial statements, transcripts, screeners, and insider trades.
 - [GLG](https://chatgpt.com/plugins/plugin_asdk_app_6a5922fc7f10819181f41752979eb0a2) - Search GLG expert call transcripts and insights from named, verified industry experts.
