@@ -131,7 +131,7 @@ flowchart LR
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
 | [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
-| [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (13) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (18) |
+| [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (13) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (19) |
 | [🎓 Learning & Education](#-learning--education) (26) | [🔬 Research & Science](#-research--science) (28) | [🩺 Health, Fitness & Wellness](#-health-fitness--wellness) (19) |
 | [✈️ Travel & Maps](#%EF%B8%8F-travel--maps) (65) | [🏠 Real Estate, Food & Local Services](#-real-estate-food--local-services) (27) | [🎵 Music, Media & Entertainment](#-music-media--entertainment) (22) |
 | [🎮 Games, Fun & Lifestyle](#-games-fun--lifestyle) (22) |  |  |
@@ -891,6 +891,7 @@ _Scam checks, AppSec, cloud security, identity, and privacy protection._
 - [CrowdStrike Falcon Foundry](https://chatgpt.com/plugins/plugins_6a8f6d7f7fac819191e3eba5a7a2e0df) - Create, validate, deploy, and troubleshoot CrowdStrike Falcon Foundry apps and workflows. 🧩
 - [Endor Labs Agent Kit](https://chatgpt.com/plugins/plugins_6a6ceacd1df481918fc5f6abe65e439c) - Run AppSec workflows for dependency fixes, SAST triage, CI/CD posture, and malware response. 🧩
 - [Guardio](https://chatgpt.com/plugins/plugin_asdk_app_6abd1d9ed5f481918b7d80cbca1d6031) - Check suspicious links and websites before opening them and review your protection status. 🧩
+- [NetAPI](https://chatgpt.com/plugins/plugin_asdk_app_6aba38a3e0248191a954e7f73e0e6edd) - Check domains and IPs against abuse lists, and look up rank, registrar, and TLD figures. · [source](https://github.com/coderockers/netapi-mcp)
 - [Norton](https://chatgpt.com/plugins/plugin_asdk_app_699dc623e5488191955863d8c4a7ad19) - Check suspicious emails, texts, images, and links for scams and phishing with Norton.
 - [Orca Security](https://chatgpt.com/plugins/plugin_asdk_app_6a79cf1668bc81919b7c5fffd14675f8) - Investigate cloud assets, alerts, and identities with reachability and blast-radius context.
 - [PowerDMARC](https://chatgpt.com/plugins/plugin_asdk_app_6a57223c7e648191b790ff2f49e8c201) - Check any domain's DMARC, SPF, and DKIM setup and dig into aggregate reports.
