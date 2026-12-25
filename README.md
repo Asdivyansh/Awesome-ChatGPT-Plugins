@@ -1441,6 +1441,7 @@ We read every listing while curating this repo. Here's what stood out:
 
 **MCP**
 
+- [awesome-mcp-business](https://github.com/theagentexperiencecompany/awesome-mcp-business) - Testing tools, pricing models, and adoption case studies for MCP server teams.
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) - The canonical MCP server list.
 - [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) - Official reference MCP servers.
 - [awesome-mcp-clients](https://github.com/punkpeye/awesome-mcp-clients) · [awesome-mcp-devtools](https://github.com/punkpeye/awesome-mcp-devtools) - MCP hosts, SDKs, and developer tools.
