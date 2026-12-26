@@ -1451,6 +1451,7 @@ We read every listing while curating this repo. Here's what stood out:
 
 - [Official MCP Registry](https://registry.modelcontextprotocol.io) · [Smithery](https://smithery.ai) · [Glama](https://glama.ai/mcp/servers) · [mcp.so](https://mcp.so) · [PulseMCP](https://www.pulsemcp.com) · [skills.sh](https://skills.sh)
 - [ChatApp Radar](https://chatappradar.com) · [ChatGPT App Tracker](https://chatgpt-app-tracker.weareroast.com) - Independent trackers of ChatGPT apps.
+- [MCP Server List](https://mcpserverlist.dev) - Open-source MCP servers by task, with what their tools can read, change or delete.
 
 **Inspiration**
 
