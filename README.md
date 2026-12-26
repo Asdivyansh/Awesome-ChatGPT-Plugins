@@ -564,6 +564,7 @@ _CRMs, prospecting data, sales engagement, and revenue intelligence._
 - [Instantly.ai](https://chatgpt.com/plugins/plugin_asdk_app_6a0c111db3e081918e05f333267f98ef) - Manage cold email campaigns, lead lists, sender accounts, and replies in Instantly.
 - [Jobber](https://chatgpt.com/plugins/plugin_asdk_app_6a7a4428a3b08191a880934cf874b88f) - Check clients, jobs, schedules, and unpaid invoices, and turn customer emails into quotes.
 - [lemlist](https://chatgpt.com/plugins/plugin_asdk_app_6a33955cc65c819187f06301e9ea1a3e) - Build and preview multichannel outreach sequences across email, LinkedIn, calls, and SMS.
+- [LinkedCamp](https://github.com/LinkedCamp/linkedcamp-mcp) - Build LinkedIn and email outreach campaigns, triage replies, and pull reports through a remote MCP server.
 - [Lusha](https://chatgpt.com/plugins/plugin_asdk_app_69e5f69b54d8819185e1638e73c15e3b) - Find verified B2B contacts and decision-makers, enrich records, and research outreach. 🧩
 - [Leadsets](https://github.com/leadsets/leadsets-mcp) - Search and enrich B2B people and companies, and verify work emails through a remote MCP server. 🧩 · [source](https://github.com/leadsets/leadsets-skills)
 - [MimikFlow](https://chatgpt.com/plugins/plugin_asdk_app_6a65bf81c31c81918cf1f3d1d5137041) - Find hot B2B leads, follow up on LinkedIn, email and WhatsApp, approve replies, see booked meetings.
