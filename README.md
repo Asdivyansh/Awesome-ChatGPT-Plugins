@@ -127,7 +127,7 @@ flowchart LR
 | --- | --- | --- |
 | [💠 Built by OpenAI](#-built-by-openai) (48) | [💻 Coding & Software Engineering](#-coding--software-engineering) (29) | [☁️ Cloud, Deploy & Databases](#%EF%B8%8F-cloud-deploy--databases) (28) |
 | [🔎 Web Search, Scraping & Browsing](#-web-search-scraping--browsing) (10) | [🤖 Automation, Agents & Integrations](#-automation-agents--integrations) (11) | [🎨 Design, Whiteboards & UI](#-design-whiteboards--ui) (36) |
-| [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (37) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (18) |
+| [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (38) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (18) |
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
 | [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
@@ -378,6 +378,7 @@ _Generate and edit images, video, voice, music, and 3D._
 - [Cloudinary](https://chatgpt.com/plugins/plugin_asdk_app_691f245d4070819184e05b4889161ba8) - Manage, modify, and host your images and videos in Cloudinary.
 - [Creatify Ad Agent](https://chatgpt.com/plugins/plugin_asdk_app_6abd8b5b65d48191ae6b239ffeb041b8) - Create video ads from a product brief, adjust shots, captions, and music, then export. 🧩
 - [ElevenLabs](https://chatgpt.com/plugins/plugin_asdk_app_6a8d784b60cc81919aeafbfaeda5fbcf) - Generate speech and custom voices, and build and manage ElevenLabs voice agents. 🧩
+- [EmpirioLabs AI](https://chatgpt.com/plugins/plugin_asdk_app_6abd51b0891c81918954286cdd388fa3) - Create images, video, speech, music, and 3D models, transcribe audio, and read documents. 🧩
 - [fal](https://chatgpt.com/plugins/plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc) - Generate images, video, audio, and 3D assets, with help choosing the right model. 🧩
 - [FLORA](https://chatgpt.com/plugins/plugin_asdk_app_6a8c516c7e308191a0091f1b9c98a621) - Generate and iterate on hero images, moodboards, and promo graphics in FLORA projects. 🧩
 - [HyperFrames by HeyGen](https://chatgpt.com/plugins/Plugin_d72b815ecf6481919e3beede9c71ef08) - Author videos in HTML, CSS, and GSAP, and turn any website into a rendered video. 🧩 · [source](https://github.com/heygen-com/hyperframes)
