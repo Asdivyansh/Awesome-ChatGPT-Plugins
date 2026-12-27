@@ -4,7 +4,7 @@
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 [![Directory](https://img.shields.io/badge/directory-4%2C338_plugins-10a37f)](catalog/README.md)
-[![Curated](https://img.shields.io/badge/hand--picked-725-0b1020)](#-plugins-by-category)
+[![Curated](https://img.shields.io/badge/hand--picked-727-0b1020)](#-plugins-by-category)
 [![Updated](https://img.shields.io/badge/updated-Oct_10%2C_2026-blue)](data/plugins.json)
 [![License: CC0-1.0](https://img.shields.io/badge/license-CC0_1.0-lightgrey.svg)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
@@ -15,7 +15,7 @@
 
 This repo has three layers:
 
-- 🌟 **725 hand-picked plugins and MCP servers** in 28 categories, from the official directory and open-source projects (below).
+- 🌟 **727 hand-picked plugins and MCP servers** in 28 categories, from the official directory and open-source projects (below).
 - 📚 **A [full, searchable catalog](catalog/README.md)** of every plugin in the directory, plus [JSON](data/plugins.json) and [CSV](data/plugins.csv) exports and a list of [public MCP endpoints](catalog/mcp-endpoints.md).
 - 🛠️ **A builder's toolkit:** official docs, SDKs, frameworks, testing tools, templates, and a [submission checklist](docs/building-plugins.md).
 
@@ -119,7 +119,7 @@ flowchart LR
 
 ## 🧭 Plugins by category
 
-**725 hand-picked plugins and MCP servers** from the official directory and open-source projects, each with a one-line summary of what it lets you do. Within each section, ⭐ editor's picks come first, then everything else A–Z.
+**727 hand-picked plugins and MCP servers** from the official directory and open-source projects, each with a one-line summary of what it lets you do. Within each section, ⭐ editor's picks come first, then everything else A–Z.
 
 **Legend:** ⭐ editor's pick · 🧩 ships skills · 🖥️ desktop app only · `source` = public source code
 
@@ -127,11 +127,11 @@ flowchart LR
 | --- | --- | --- |
 | [💠 Built by OpenAI](#-built-by-openai) (48) | [💻 Coding & Software Engineering](#-coding--software-engineering) (29) | [☁️ Cloud, Deploy & Databases](#%EF%B8%8F-cloud-deploy--databases) (28) |
 | [🔎 Web Search, Scraping & Browsing](#-web-search-scraping--browsing) (10) | [🤖 Automation, Agents & Integrations](#-automation-agents--integrations) (11) | [🎨 Design, Whiteboards & UI](#-design-whiteboards--ui) (36) |
-| [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (38) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (18) |
+| [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (38) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (12) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (18) |
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
 | [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
-| [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (13) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (19) |
+| [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (14) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (19) |
 | [🎓 Learning & Education](#-learning--education) (26) | [🔬 Research & Science](#-research--science) (28) | [🩺 Health, Fitness & Wellness](#-health-fitness--wellness) (19) |
 | [✈️ Travel & Maps](#%EF%B8%8F-travel--maps) (65) | [🏠 Real Estate, Food & Local Services](#-real-estate-food--local-services) (27) | [🎵 Music, Media & Entertainment](#-music-media--entertainment) (22) |
 | [🎮 Games, Fun & Lifestyle](#-games-fun--lifestyle) (22) |  |  |
@@ -431,6 +431,7 @@ _Write, translate, and publish to CMSs, newsletters, and websites._
 - [TextExpander](https://chatgpt.com/plugins/plugin_asdk_app_6a7b8b9fd0b881918176d1a723ccfe14) - Search, create, update, and organize TextExpander snippets and snippet groups.
 - [WordPress.com](https://chatgpt.com/plugins/plugin_asdk_app_6a2b62fd753c8191bcff02ac79b54c6b) - Plan, write, design, and launch a WordPress.com site from a description, or edit one. 🧩
 - [WPVibe](https://chatgpt.com/plugins/plugin_asdk_app_6a244fb509e481918985fee76373b0f9) - Manage self-hosted WordPress content, plugins, themes, and media, and run safe admin commands.
+- [Write Like Me — Voice Pattern](https://chatgpt.com/plugins/plugins_6a69d210819081919ced6e297b365bb5) - Build an editable Markdown voice profile from writing samples for emails and LinkedIn posts. 🧩 · [source](https://github.com/HopLittleBunny/write-like-me)
 
 <div align="right"><a href="#-plugins-by-category">⬆ back to categories</a></div>
 
@@ -827,6 +828,7 @@ _Hire, get hired, and manage people._
 - [Ashby](https://chatgpt.com/plugins/plugin_asdk_app_6a33192d4f9481919b05403bdae08b95) - Query pipeline, candidates, and interview transcripts, then move stages or send emails.
 - [Backstage](https://chatgpt.com/plugins/plugin_asdk_app_69a0aadb357881919d302c37ba986b0f) - Find and apply to acting roles in film, TV, theater and commercials, and track auditions.
 - [BrightHire](https://chatgpt.com/plugins/plugin_asdk_app_6a0b4c582dd881919fd81aeec8796674) - Search interview transcripts, AI notes, scorecards, and candidate summaries you can access. 🧩
+- [Career Centre](https://chatgpt.com/plugins/plugins_6a565bb471908191a969cffc4aa6296f) - Compare job ads with your CV and practise interview answers using the same evidence. 🧩 · [source](https://github.com/HopLittleBunny/career-centre)
 - [Deel](https://chatgpt.com/plugins/plugin_asdk_app_695d0a81f29c8191be9fcd0c203ba23a) - Compare global hiring models and estimate employer cost and take-home pay in 150+ countries.
 - [Gem](https://chatgpt.com/plugins/plugin_asdk_app_6a7a4cc905ec819183df5c4473f2cf85) - Query hiring analytics, pull applications, rediscover past talent, and take bulk actions.
 - [Lattice](https://chatgpt.com/plugins/plugin_asdk_app_6a27216254c88191b7b96690c296a550) - Bring Lattice reviews, 1:1s, feedback, and goals into performance management conversations.
