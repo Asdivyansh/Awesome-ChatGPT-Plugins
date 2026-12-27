@@ -130,7 +130,7 @@ flowchart LR
 | [🎬 Image, Video, Audio & Music Creation](#-image-video-audio--music-creation) (38) | [✍️ Writing, Publishing & Websites](#%EF%B8%8F-writing-publishing--websites) (11) | [📝 Docs, Notes & Knowledge](#-docs-notes--knowledge) (18) |
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
-| [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
+| [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (48) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
 | [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (13) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (19) |
 | [🎓 Learning & Education](#-learning--education) (26) | [🔬 Research & Science](#-research--science) (28) | [🩺 Health, Fitness & Wellness](#-health-fitness--wellness) (19) |
 | [✈️ Travel & Maps](#%EF%B8%8F-travel--maps) (65) | [🏠 Real Estate, Food & Local Services](#-real-estate-food--local-services) (27) | [🎵 Music, Media & Entertainment](#-music-media--entertainment) (22) |
@@ -723,8 +723,9 @@ _Market data, brokerages, institutional research, crypto, and personal finance._
 - [Daloopa](https://chatgpt.com/plugins/plugin_connector_692f6343042c8191b6617e8352444692) - Pull source-linked fundamental KPIs from filings and transcripts to build models and comps. 🧩
 
 <details>
-<summary><b>Show 32 more</b></summary>
+<summary><b>Show 33 more</b></summary>
 
+- [Equibles](https://chatgpt.com/plugins/plugin_asdk_app_6a64122eab2c8191ba139220db8963ef) - Research stocks with SEC filings, call transcripts, 13F holdings, insider trades, and options.
 - [Etherscan](https://chatgpt.com/plugins/plugin_asdk_app_6a9a645c20f4819187369704eae1f1ec) - Look up wallet balances, transactions, token transfers, and verified contracts on EVM chains. 🧩
 - [Ethos](https://chatgpt.com/plugins/plugin_asdk_app_69d640fa388c8191bf830795f12a0fa9) - Get a personalized term life insurance price estimate by answering five quick questions.
 - [FactSet AI-Ready Data](https://chatgpt.com/plugins/plugin_asdk_app_699727751b1c819193883394649579e2) - Connect FactSet financial data and analytics to investment research workflows in ChatGPT.
