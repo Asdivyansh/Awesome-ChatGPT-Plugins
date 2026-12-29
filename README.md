@@ -828,6 +828,7 @@ _Hire, get hired, and manage people._
 - [Backstage](https://chatgpt.com/plugins/plugin_asdk_app_69a0aadb357881919d302c37ba986b0f) - Find and apply to acting roles in film, TV, theater and commercials, and track auditions.
 - [BrightHire](https://chatgpt.com/plugins/plugin_asdk_app_6a0b4c582dd881919fd81aeec8796674) - Search interview transcripts, AI notes, scorecards, and candidate summaries you can access. 🧩
 - [Deel](https://chatgpt.com/plugins/plugin_asdk_app_695d0a81f29c8191be9fcd0c203ba23a) - Compare global hiring models and estimate employer cost and take-home pay in 150+ countries.
+- [Frontrunner Jobs](https://chatgpt.com/plugins/plugin_asdk_app_6b050805b42881919c4e161d0706d6ba) - Search open jobs worldwide by role, place, pay and remote status, and read full postings.
 - [Gem](https://chatgpt.com/plugins/plugin_asdk_app_6a7a4cc905ec819183df5c4473f2cf85) - Query hiring analytics, pull applications, rediscover past talent, and take bulk actions.
 - [Lattice](https://chatgpt.com/plugins/plugin_asdk_app_6a27216254c88191b7b96690c296a550) - Bring Lattice reviews, 1:1s, feedback, and goals into performance management conversations.
 - [LinkedIn](https://chatgpt.com/plugins/plugin_asdk_app_69949aa62bf48191be5e57a01202beca) - Look up a professional's title, company and location, then open their LinkedIn profile.
