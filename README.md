@@ -425,6 +425,7 @@ _Write, translate, and publish to CMSs, newsletters, and websites._
 - [Contentful](https://chatgpt.com/plugins/plugin_asdk_app_6a3150b48fc48191bada02772af0e616) - Run content management operations in Contentful spaces, with tool access set by space admins.
 - [DeepL](https://chatgpt.com/plugins/plugin_asdk_app_6a4df46ad864819185a140122a0f835d) - Translate text in 100+ languages and full documents while keeping their layout and formatting. 🧩
 - [Dramatica](https://chatgpt.com/plugins/plugin_asdk_app_6a8deeac5f748191be22cc2500ce771e) - Inspect and refine saved Stories and Storyforms using Dramatica's story-structure model.
+- [Humanizer PRO](https://chatgpt.com/plugins/plugin_asdk_app_6b16af91509c8191b5b81742c9d37b3d) - Rewrite AI-assisted drafts in Everyday, Formal or SEO mode so they read more naturally. 🧩 · [source](https://github.com/khadinakbarlabs/humanizer-pro-mcp)
 - [Sanity](https://chatgpt.com/plugins/plugin_asdk_app_69ceae6d8d78819192e59f76b8e170b5) - Create, query, and audit structured content, coordinate releases, and set up Sanity projects.
 - [ShotClick](https://chatgpt.com/plugins/plugin_asdk_app_6aa28e5a079c81919a66c838973eaa1d) - Work inside formatted screenplays: scenes, revisions, production breakdowns, and .fdx files.
 - [Smartling](https://chatgpt.com/plugins/plugin_asdk_app_6a7da2b1c32881919265c2a68e2e6a1c) - Translate text with Smartling machine translation and manage localized content at scale.
