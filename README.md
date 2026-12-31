@@ -379,6 +379,7 @@ _Generate and edit images, video, voice, music, and 3D._
 - [Creatify Ad Agent](https://chatgpt.com/plugins/plugin_asdk_app_6abd8b5b65d48191ae6b239ffeb041b8) - Create video ads from a product brief, adjust shots, captions, and music, then export. 🧩
 - [ElevenLabs](https://chatgpt.com/plugins/plugin_asdk_app_6a8d784b60cc81919aeafbfaeda5fbcf) - Generate speech and custom voices, and build and manage ElevenLabs voice agents. 🧩
 - [EmpirioLabs AI](https://chatgpt.com/plugins/plugin_asdk_app_6abd51b0891c81918954286cdd388fa3) - Create images, video, speech, music, and 3D models, transcribe audio, and read documents. 🧩
+- [Everygen](https://chatgpt.com/plugins/plugin_asdk_app_6a7196b289e081919f53f36a387d971a) - Create AI videos, images and voiceovers with several models.
 - [fal](https://chatgpt.com/plugins/plugin_asdk_app_6a19d5012d308191a00a48780f7dcdcc) - Generate images, video, audio, and 3D assets, with help choosing the right model. 🧩
 - [FLORA](https://chatgpt.com/plugins/plugin_asdk_app_6a8c516c7e308191a0091f1b9c98a621) - Generate and iterate on hero images, moodboards, and promo graphics in FLORA projects. 🧩
 - [HyperFrames by HeyGen](https://chatgpt.com/plugins/Plugin_d72b815ecf6481919e3beede9c71ef08) - Author videos in HTML, CSS, and GSAP, and turn any website into a rendered video. 🧩 · [source](https://github.com/heygen-com/hyperframes)
