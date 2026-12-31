@@ -977,7 +977,7 @@ _Literature search, citations, scientific computing, and AI models for biology a
 - [Patsnap Patent Paper Search](https://chatgpt.com/plugins/plugin_asdk_app_6a69949cfa40819183b8e7cc09329d96) - Search Patsnap's global patent and literature databases with semantic or keyword queries.
 
 <details>
-<summary><b>Show 11 more</b></summary>
+<summary><b>Show 12 more</b></summary>
 
 - [Proto](https://chatgpt.com/plugins/plugin_asdk_app_6a8a0cf734e48191aec4c958de2d145c) - Run biological AI models and bioinformatics tools, deploy them to Modal, and fetch results.
 - [qBraid](https://chatgpt.com/plugins/plugin_asdk_app_6a9b5284465c8191b6eba9a977d148a8) - Explore quantum devices, simulate circuits, submit quantum jobs, and inspect results. 🧩
@@ -987,6 +987,7 @@ _Literature search, citations, scientific computing, and AI models for biology a
 - [Scite](https://chatgpt.com/plugins/plugin_asdk_app_6952b3a3f1e881918951582d59483c78) - Search papers, inspect citation context and citation graphs, and format bibliographies.
 - [SkyWatch](https://chatgpt.com/plugins/plugin_asdk_app_699c97e791ac8191ac8156422cae82a4) - Find archive satellite imagery from Planet, Airbus, and others by location, date, and cloud.
 - [Tamarind Bio](https://chatgpt.com/plugins/plugin_asdk_app_6a5fc156fad88191a3977b60131d7391) - Submit and monitor jobs across 300+ protein design, docking, and molecular dynamics tools. 🧩
+- [TranscriptFetch](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp) - Fetch timestamped transcripts of YouTube, TikTok and Instagram videos, and list channel videos (paid). · [source](https://github.com/TranscriptFetch/youtube-tiktok-instagram-transcript-mcp)
 - [Uncountable (US)](https://chatgpt.com/plugins/plugin_asdk_app_6a8c47613d5c81919424829ee2b74d56) - Search your lab's experiments, formulations, and test results and draft technical write-ups.
 - [Undermind](https://chatgpt.com/plugins/plugin_asdk_app_6a60df60877081919ad4a8109d27535d) - Search the literature comprehensively, read full-text papers, and retrieve open-access PDFs.
 - [Wiley Scholar Gateway](https://chatgpt.com/plugins/plugin_asdk_app_697376c845f08191a7a95a5f26924060) - Get answers grounded in Wiley peer-reviewed journals with verifiable citations and DOI links.
