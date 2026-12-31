@@ -131,7 +131,7 @@ flowchart LR
 | [✅ Project & Task Management](#-project--task-management) (14) | [📅 Meetings, Calendar & Scheduling](#-meetings-calendar--scheduling) (16) | [💬 Email & Team Chat](#-email--team-chat) (14) |
 | [🤝 Sales, CRM & Customer Support](#-sales-crm--customer-support) (28) | [📣 Marketing, SEO & Social Media](#-marketing-seo--social-media) (34) | [🛍️ E-commerce & Shopping](#%EF%B8%8F-e-commerce--shopping) (17) |
 | [💳 Payments, Accounting & Payroll](#-payments-accounting--payroll) (26) | [📈 Investing, Markets & Personal Finance](#-investing-markets--personal-finance) (47) | [📊 Data, Analytics & BI](#-data-analytics--bi) (42) |
-| [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (13) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (19) |
+| [👥 HR, Recruiting & Careers](#-hr-recruiting--careers) (14) | [⚖️ Legal, Compliance & Government](#%EF%B8%8F-legal-compliance--government) (30) | [🔐 Security & Privacy](#-security--privacy) (19) |
 | [🎓 Learning & Education](#-learning--education) (26) | [🔬 Research & Science](#-research--science) (28) | [🩺 Health, Fitness & Wellness](#-health-fitness--wellness) (19) |
 | [✈️ Travel & Maps](#%EF%B8%8F-travel--maps) (65) | [🏠 Real Estate, Food & Local Services](#-real-estate-food--local-services) (27) | [🎵 Music, Media & Entertainment](#-music-media--entertainment) (22) |
 | [🎮 Games, Fun & Lifestyle](#-games-fun--lifestyle) (22) |  |  |
@@ -835,6 +835,7 @@ _Hire, get hired, and manage people._
 - [LinkedIn](https://chatgpt.com/plugins/plugin_asdk_app_69949aa62bf48191be5e57a01202beca) - Look up a professional's title, company and location, then open their LinkedIn profile.
 - [MentorCruise](https://chatgpt.com/plugins/plugin_asdk_app_6a28f1ae232c819195f8a8faec6c255c) - Search vetted mentors by skill, budget, and response time and get a booking link.
 - [Monster Job Search](https://chatgpt.com/plugins/plugin_asdk_app_6a75c25329c88191989f792e75b59181) - Search live Monster jobs by location, remote status, and seniority, with salary ranges.
+- [OpeningsFirst](https://chatgpt.com/plugins/plugin_asdk_app_6b055425a03c8191a068143cce9364a6) - Find new jobs from company career pages, tailor your resume, and track each application. 🧩
 - [Workable MCP Server](https://chatgpt.com/plugins/plugin_asdk_app_6a2158d8212c8191a6183eb83b8f9b46) - Manage jobs, candidates, offers, time off, and employee lookups in your Workable account.
 
 <div align="right"><a href="#-plugins-by-category">⬆ back to categories</a></div>
